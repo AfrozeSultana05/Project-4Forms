@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Description" content="This is a course Registration form">
+    <meta name="keywords" contents="Course,course,Reg frm,Course Registration form">
+    <meta name="author" content="Afroze Sultana">
+    <title>Project4</title>
+    <style>
+      body {
+        background-color: rgb(1, 1, 34);
+        color: bisque;
+        font-size: medium;
+      }
+      input {
+        background-color: bisque;
+        color: black;
+      }
+      select {
+        background-color: bisque;
+        color: black;
+        padding: auto;
+      }
+      fieldset {
+        margin-bottom: 15px;
+        border: 2px solid beige;
+        box-shadow: 7px 7px 5px blanchedalmond;
+        padding: 10px;
+      }
+      table {
+        margin-top: 10px;
+        padding: 5px;
+        word-spacing: normal;
+      }
+      textarea {
+        background-color: bisque;
+        color: black;
+      }
+      choosefile {
+        background-color: bisque;
+        color: black;
+        padding: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Login Page</h2>
+    <form action="ThankYou.html" target="_blank" method="get">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="FN">Name</label></td>
+            <td>
+              <input
+                type="text"
+                maxlength="20"
+                id="FN"
+                name="FN"
+                placeholder="Eg:Shinchan"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="SN">Surname</label></td>
+            <td>
+              <input type="text" id="SN" name="SN" placeholder="Eg:Nohara" />
+            </td>
+          </tr>
+          <tr><td><label for="Age">Age</label></td>
+            <td>
+              <input
+                type="number"
+                name="Age"
+                min="18"
+                max="65"
+                placeholder="Eg:5"
+              />
+            </td>
+          <tr>
+            <td><label for="MoNumber">Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                pattern="[0-9]{10}"
+                name="MoNumber"
+                placeholder="Eg:9876543210"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Email">Email</label></td>
+            <td>
+              <input
+                type="email"
+                name="Email"
+                placeholder="Eg:yourname@gmail.com"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Password">Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="Password"
+                placeholder="Enter your password"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="ConiPassword">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="ConiPassword"
+                placeholder="Re-enter your password"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="DOB">Date of Birth</label></td>
+            <td><input type="date" name="DOB" /><br /></td>
+          </tr>
+          <tr>
+            <td><label for="Gender" Select="One">Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="Male" />Male
+              <input type="radio" name="gender" value="Female" />Female
+              <input type="radio" name="gender" value="Others" />others<br />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="Country" Select="One">Select Country </label></td>
+            <td>
+              <select>
+                <option>Select Your Country</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+                <option value="Canada">Canada</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="picture">Upload Picture</label></td>
+            <td>
+              <input type="file" id="picture" name="picture" accept="image/*" />
+            </td>
+          </tr>
+          <tr><td><label for="Skill">Skill</label></td>
+          <td><input type="text" name="Skill" value="Java" readonly /></td></tr>
+          <tr>
+            <td>
+              <label for="Reset"><input type="reset" value="Reset" /></label>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br/>
+      <fieldset>
+        <table>
+          <legend>Course Details</legend>
+          <tr>
+            <td><label for="Course" Select="One">Select Course </label></td>
+            <td>
+              <select>
+                <option>Select One Course</option>
+                <option>Java Full Stack</option>
+                <option>Python Full Stack</option>
+                <option>Data Science</option>
+                <option>DevOps</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Mode" Check="One">Mode of Training</label></td>
+            <td>
+              <input type="radio" name="mode" value="Online" checked />Online
+              <input type="radio" name="mode" value="Offline" />Offline<br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="TextArea" name="TextArea">Comments</label></td>
+            <td>
+              <textarea
+                rows="4"
+                cols="50"
+                placeholder="Enter your comments here..."
+                range="3";
+              ></textarea
+              ><br />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
